@@ -1,0 +1,199 @@
+<html lang="ko" data-view="ink" data-service="welcome"
+    class="notosanskr_b38f8f94-module__Q0NAua__variable roboto_dc4b6be3-module__svfyYa__variable">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1">
+    <title>교보문고 | 대한민국 최고의 도서쇼핑몰</title>
+    <!-- Tailwind & Swiper JS/CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <link rel="stylesheet" href="css/style.css"/>
+</head>
+
+<body class="font-body relative bg-white">
+    <div class="relative min-w-[1440px]">
+        <!-- Header -->
+        <header id="mainHeader" class="header_wrapper sticky top-0 w-full bg-white z-[5000] border-b border-gray-200 shadow-sm">
+            <div class="top-banner-area h-[70px] w-full bg-[#f4f4f4] transition-all duration-300">
+                <div class="max-w-300 mx-auto flex justify-center items-center h-full"><img alt="상단 배너" class="h-[70px]" src="https://contents.kyobobook.co.kr/display/i_1200_70_2dd0e485ae1b4f1ab6e7b1825addae30.jpg"></div>
+            </div>
+            <div class="main-header-area max-w-300 mx-auto py-5 flex items-center justify-between px-4 transition-all duration-300">
+                <div class="flex items-center gap-10">
+                    <a href="#" onclick="location.reload()"><img alt="교보문고" width="160" src="https://contents.kyobobook.co.kr/resources/fo/images/common/ink/united/logo_book.svg"></a>
+                    <div class="relative flex h-11 items-center rounded-3xl border-2 border-[#00814a] w-[480px] px-5">
+                        <select class="text-xs font-bold mr-3 outline-none bg-transparent">
+                            <option>통합검색</option>
+                        </select>
+                        <input id="searchKeyword" type="text" placeholder="검색어를 입력하세요" class="w-full outline-none text-sm bg-transparent">
+                        <button id="searchBtn" class="ml-2 text-[#00814a]"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" x2="16.65" y2="16.65"></line></svg></button>
+                    </div>
+                </div>
+                <div class="flex gap-6 items-center">
+                    <div class="flex gap-4 text-xs font-bold uppercase text-gray-400">
+                        <a href="#">Login</a><a href="#">Join</a><a href="#">Cart</a>
+                    </div>
+                    <button class="w-8 h-8 bg-gray-100 rounded-full flex items-center justify-center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></button>
+                </div>
+            </div>
+            <div class="gnb-area border-t border-gray-100 py-3">
+                <div class="max-w-300 mx-auto px-4 flex items-center gap-8">
+                    <button class="p-1"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></button>
+                    <ul class="flex items-center gap-6">
+                        <li class="gnb-menu-item point">트렌드+</li>
+                        <li class="gnb-menu-item point">새학기혜택</li>
+                        <li class="gnb-menu-item">베스트</li>
+                        <li class="gnb-menu-item">신상품</li>
+                        <li class="gnb-menu-item point">이벤트</li>
+                        <li class="gnb-menu-item">바로펀딩</li>
+                        <li class="gnb-menu-item">CASTing</li>
+                    </ul>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <!-- 1. 메인 캐러셀 & 우측 추천 (디자인 보존) -->
+            <section class="max-w-300 mx-auto mb-10 px-4 mt-8 flex gap-6 h-[360px]">
+                <div class="swiper mainSwiper rounded-2xl overflow-hidden flex-1 h-full shadow-md">
+                    <div class="swiper-wrapper" id="mainBannerWrapper"></div>
+                    <div class="swiper-pagination"></div>
+                    <div class="swiper-button-next text-white"></div>
+                    <div class="swiper-button-prev text-white"></div>
+                </div>
+                
+                <div class="w-[274px] bg-white border border-gray-100 rounded-2xl flex flex-col shadow-sm h-full overflow-hidden">
+                    <div class="flex-1 flex items-center justify-center relative">
+                        <img id="sideRecommendImg" src="img/banners/i_274_274_05476064cb204705904bfd113c4ae302.jpg" 
+                             class="h-full object-contain drop-shadow-2xl transition-transform hover:scale-105 duration-300">
+                    </div>
+                    <div class="p-5 text-center bg-white">
+                        <p class="text-[15px] font-bold text-gray-900 line-clamp-1 mb-1">다이어트 마스터 클래스</p>
+                        <p class="text-[12px] text-gray-400 line-clamp-1">운동 없이 체지방만 빠지는 기적의 식사법!</p>
+                    </div>
+                </div>
+            </section>
+
+             <!-- 2. 아이콘 메뉴 (정렬 및 크기 최적화) -->
+            <section class="max-w-300 mx-auto mb-16 px-4 flex items-center justify-between py-4">
+                <div class="flex-1 flex justify-between items-center pr-8">
+                    <div class="icon-menu-btn"><div class="icon-circle">🎉</div><span class="icon-text">혜택·이벤트</span></div>
+                    <div class="icon-menu-btn"><div class="icon-circle">%</div><span class="icon-text">오늘만특가</span></div>
+                    <div class="icon-menu-btn"><div class="icon-circle">📱</div><span class="icon-text">APP혜택</span></div>
+                    <div class="icon-menu-btn"><div class="icon-circle">🎁</div><span class="icon-text">기프트카드</span></div>
+                    <div class="icon-menu-btn"><div class="icon-circle">📦</div><span class="icon-text">바로출판</span></div>
+                    <div class="icon-menu-btn"><div class="icon-circle">📚</div><span class="icon-text">이달의 책</span></div>
+                    <div class="icon-menu-btn"><div class="icon-circle">✏️</div><span class="icon-text">손글씨대회</span></div>
+                    <div class="icon-menu-btn"><div class="icon-circle">🧸</div><span class="icon-text">오늘의굿즈</span></div>
+                    <div class="icon-menu-btn"><div class="icon-circle">👍</div><span class="icon-text">추천</span></div>
+                    <div class="icon-menu-btn"><div class="icon-circle">🖋️</div><span class="icon-text">책그리고꽃</span></div>
+                </div>
+                <div class="w-[274px] h-[96px] shrink-0">
+                    <img src="img/banners/a092ded57dc94fab957bf53a79f408b8.jpg" class="w-full h-full object-cover rounded-xl shadow-sm hover:shadow-md transition-shadow cursor-pointer">
+                </div>
+            </section>
+
+            <!-- 3. 오늘의 선택 (1 Large + 3 Small 완벽 수정) -->
+            <section class="max-w-300 mx-auto mb-20 px-4">
+                <div class="mb-8 flex items-end justify-between border-b-2 border-black pb-4">
+                    <div class="flex items-end">
+                        <h2 class="fz-24 fw-700 mr-10">오늘의 선택</h2>
+                        <div class="flex gap-6" id="todayTabs">
+                            <button class="fz-14 fw-700 text-[#00814a] underline cate-btn active" data-cate="KOR">국내도서</button>
+                            <button class="fz-14 text-gray-500 cate-btn" data-cate="ENG">외국도서</button>
+                            <button class="fz-14 text-gray-500 cate-btn" data-cate="EBK">eBook</button>
+                            <button class="fz-14 text-gray-500 cate-btn" data-cate="SAM">sam</button>
+                            <button class="fz-14 text-gray-500 cate-btn" data-cate="HOT">핫트랙스</button>
+                            <button class="fz-14 text-gray-500 cate-btn" data-cate="ONLY">교보ONLY</button>
+                        </div>
+                    </div>
+                    <a href="#" class="text-xs font-bold text-gray-400">더보기 +</a>
+                </div>
+
+                <div class="flex gap-4 items-center relative min-h-[420px]">
+                    <!-- 왼쪽 주인공 도서 (230px 최적화) -->
+                    <div id="todayBookDetail" class="w-[52%] flex gap-8 items-center transition-all duration-500">
+                        <div class="w-[230px] shrink-0 shadow-2xl rounded-xl overflow-hidden border bg-white">
+                            <img id="detailImg" src="" class="w-full aspect-[1/1.45] object-cover">
+                        </div>
+                        <div class="flex-1 flex flex-col gap-6 pr-4">
+                            <h3 id="detailTitle" class="text-[30px] font-black leading-tight text-gray-900 line-clamp-1"></h3>
+                            <div class="flex flex-col gap-4">
+                                <div class="flex items-start gap-2">
+                                    <span class="text-[#5b68df] mt-1 shrink-0">
+                                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-2 12H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg>
+                                    </span>
+                                    <span id="detailSubtitle" class="text-[17px] font-bold text-[#5b68df] leading-snug"></span>
+                                </div>
+                                <p id="detailDesc" class="text-gray-500 leading-[1.7] text-[15px] line-clamp-4"></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 오른쪽 리스트 (slidesPerView: 4로 설정하고 Active 숨겨서 3개 노출) -->
+                    <div class="w-[48%] relative">
+                        <div class="swiper todaySwiper today-swiper">
+                            <div class="swiper-wrapper" id="todaySliderWrapper"></div>
+                        </div>
+                        <div class="absolute top-1/2 -left-6 -translate-y-1/2 z-10">
+                            <button id="todayPrevBtn" class="w-10 h-10 bg-white border rounded-full shadow-lg flex items-center justify-center hover:bg-gray-50">〈</button>
+                        </div>
+                        <div class="absolute top-1/2 -right-4 -translate-y-1/2 z-10">
+                            <button id="todayNextBtn" class="w-10 h-10 bg-white border rounded-full shadow-lg flex items-center justify-center hover:bg-gray-50">〉</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 4. 베스트 (카카오 API) -->
+            <section class="bg-gray-50 py-20 mb-20 px-4">
+                <div class="max-w-300 mx-auto">
+                    <h2 class="fz-24 fw-700 mb-10">베스트</h2>
+                    <div id="bestGrid" class="grid grid-cols-5 gap-y-12 gap-x-8"></div>
+                </div>
+            </section>
+
+            <!-- 5. 작가 및 출판사 추천 (카카오 API) -->
+            <section class="max-w-300 mx-auto px-4 grid grid-cols-2 gap-16 mb-20">
+                <div>
+                    <h2 class="fz-24 fw-700 border-b border-gray-200 pb-4 mb-8 text-xl">볼로냐 상 수상! 이억배 작가 대표작</h2>
+                    <div id="authorGrid" class="grid grid-cols-3 gap-6"></div>
+                </div>
+                <div>
+                    <h2 class="fz-24 fw-700 border-b border-gray-200 pb-4 mb-8 text-xl">출판사에서 자신있게 추천해요</h2>
+                    <div id="publisherGrid" class="grid grid-cols-3 gap-6"></div>
+                </div>
+            </section>
+
+            <!-- 6. MD 추천 (카카오 API) -->
+            <section class="max-w-300 mx-auto px-4 mb-20">
+                <div class="flex items-center justify-between mb-6 border-b-2 border-black pb-4">
+                    <h2 class="fz-24 fw-700">MD들이 신중하게 골랐어요</h2>
+                    <div class="flex gap-5" id="mdTabs">
+                        <button class="fz-14 fw-700 text-[#00814a] underline cate-btn active" data-cate="소설">국내도서</button>
+                        <button class="fz-14 text-gray-500 cate-btn" data-cate="english">외국도서</button>
+                        <button class="fz-14 text-gray-500 cate-btn" data-cate="경제경영">eBook</button>
+                        <button class="fz-14 text-gray-500 cate-btn" data-cate="자기계발">sam</button>
+                        <button class="fz-14 text-gray-500 cate-btn" data-cate="디자인">핫트랙스</button>
+                    </div>
+                </div>
+                <div id="mdList" class="flex gap-6 overflow-x-auto md-scroll-area pb-8"></div>
+            </section>
+        </main>
+
+        <footer class="bg-white border-t py-12 mt-20 text-center">
+            <p class="fz-12 text-gray-400">© KYOBO BOOK CENTRE. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <!-- 상세 모달 -->
+    <div id="customDetailModal">
+        <div class="bg-white w-[1000px] h-[80vh] rounded-3xl overflow-hidden flex relative shadow-2xl">
+            <button id="closeModalBtn" class="absolute top-8 right-8 text-gray-300 hover:text-black fz-24">✕</button>
+            <div id="modalBody" class="flex w-full p-16 gap-12 overflow-y-auto"></div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

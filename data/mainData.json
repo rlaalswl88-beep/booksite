@@ -1,0 +1,91 @@
+{
+  "banners": [
+    { "id": 1, "img": "img/banners/1.jpg", "title": "메인 프로모션 1" },
+    { "id": 2, "img": "img/banners/2.jpg", "title": "메인 프로모션 2" },
+    { "id": 3, "img": "img/banners/3.jpg", "title": "메인 프로모션 3" },
+    { "id": 4, "img": "img/banners/4.jpg", "title": "메인 프로모션 4" },
+    { "id": 5, "img": "img/banners/5.jpg", "title": "메인 프로모션 5" },
+    { "id": 6, "img": "img/banners/6.jpg", "title": "메인 프로모션 6" },
+    { "id": 7, "img": "img/banners/7.jpg", "title": "메인 프로모션 7" },
+    { "id": 8, "img": "img/banners/8.jpg", "title": "메인 프로모션 8" },
+    { "id": 9, "img": "img/banners/9.jpg", "title": "메인 프로모션 9" },
+    { "id": 10, "img": "img/banners/10.jpg", "title": "메인 프로모션 10" },
+    { "id": 11, "img": "img/banners/11.png", "title": "메인 프로모션 11" },
+    { "id": 12, "img": "img/banners/12.png", "title": "메인 프로모션 12" }
+  ],
+  "today": {
+    "KOR": [
+      { "id": 1, "title": "다시,초격차", "author": "AI 시대에 초격차 국가로 도약하기 위한 제언",
+       "price": "불확실성이 일상화된 시대, 성장의 공식은 무너졌다. 우리는 왜 '제도와 리더십'에 주목해야 하는가. 33년 초격차 경영의 경험에서 길어낸 권오현의 통찰을 담았다."
+       , "img": "img/today/KOR/1.jpg" },
+      { "id": 2, "title": "만화의 원리", "author": "막힘없이 페이지를 넘기게 만드는 기술", "price": "유명 작가들의 창작 비법을 통해 만화의 제작 과정을 엿보게 하는 책. 그리는 기술을 넘어, 프로들이 장면과 이야기를 설계하는 사고방식을 보여준다.", "img": "img/today/KOR/2.jpg" },
+      { "id": 3, "title": "미국은 왜 전쟁을 멈추지 못하는가", "author": "1조 달러 전쟁 기계, 미국 군산복합체의 실체", "price": "혼란을 먹고 크는 죽음의 상인 미국. 산업, 정치, 패권이 복잡하게 얽혀 스스로 통제 불가능한 전쟁기계가 되어버린 지금. 미국 군산복합체의 실체를 파헤친다.", "img": "img/today/KOR/3.jpg" },
+      { "id": 4, "title": "죔레는 거기에", "author": "국내 최초 헝가리어 원전 번역 출간", "price": "종말과 부조리의 세계를 탐구해온 헝가리 현대문학의 거장이 발표한 장편 소설. 유려한 문체의 리듬감과 풍자적이고 유머러스한 문장과 플롯이 깊은 몰입감을 선사한다.", "img": "img/today/KOR/4.jpg" }
+    ],
+    "ENG": [
+      { "id": 1, "title": "국내 추천 도서 1", "author": "김작가", "price": 15000, "img": "img/today/ENG/1.jpg" },
+      { "id": 2, "title": "국내 추천 도서 2", "author": "이작가", "price": 18000, "img": "img/today/ENG/2.jpg" },
+      { "id": 3, "title": "국내 추천 도서 3", "author": "박작가", "price": 14000, "img": "img/today/ENG/3.jpg" },
+      { "id": 4, "title": "국내 추천 도서 4", "author": "최작가", "price": 16000, "img": "img/today/ENG/4.jpg" }
+    ],
+    "EBK": [
+      { "id": 1, "title": "국내 추천 도서 1", "author": "김작가", "price": 15000, "img": "img/today/EBK/1.jpg" },
+      { "id": 2, "title": "국내 추천 도서 2", "author": "이작가", "price": 18000, "img": "img/today/EBK/2.jpg" },
+      { "id": 3, "title": "국내 추천 도서 3", "author": "박작가", "price": 14000, "img": "img/today/EBK/3.jpg" },
+      { "id": 4, "title": "국내 추천 도서 4", "author": "최작가", "price": 16000, "img": "img/today/EBK/4.jpg" }
+    ],
+    "SAM": [
+      { "id": 1, "title": "국내 추천 도서 1", "author": "김작가", "price": 15000, "img": "img/today/SAM/1.jpg" },
+      { "id": 2, "title": "국내 추천 도서 2", "author": "이작가", "price": 18000, "img": "img/today/SAM/2.jpg" },
+      { "id": 3, "title": "국내 추천 도서 3", "author": "박작가", "price": 14000, "img": "img/today/SAM/3.jpg" },
+      { "id": 4, "title": "국내 추천 도서 4", "author": "최작가", "price": 16000, "img": "img/today/SAM/4.jpg" }
+    ],
+    "HOT": [
+      { "id": 1, "title": "국내 추천 도서 1", "author": "김작가", "price": 15000, "img": "img/today/HOT/1.jpg" },
+      { "id": 2, "title": "국내 추천 도서 2", "author": "이작가", "price": 18000, "img": "img/today/HOT/2.jpg" },
+      { "id": 3, "title": "국내 추천 도서 3", "author": "박작가", "price": 14000, "img": "img/today/HOT/3.jpg" },
+      { "id": 4, "title": "국내 추천 도서 4", "author": "최작가", "price": 16000, "img": "img/today/HOT/4.jpg" }
+    ],
+    "ONLY": [
+      { "id": 1, "title": "국내 추천 도서 1", "author": "김작가", "price": 15000, "img": "img/today/ONLY/1.jpg" },
+      { "id": 2, "title": "국내 추천 도서 2", "author": "이작가", "price": 18000, "img": "img/today/ONLY/2.jpg" },
+      { "id": 3, "title": "국내 추천 도서 3", "author": "박작가", "price": 14000, "img": "img/today/ONLY/3.jpg" },
+      { "id": 4, "title": "국내 추천 도서 4", "author": "최작가", "price": 16000, "img": "img/today/ONLY/4.jpg" }
+    ]
+  },
+  "best": [
+    { "rank": 1, "title": "베스트셀러 1위", "author": "인기작가", "price": 15000, "img": "https://contents.kyobobook.co.kr/sih/fit-in/200x0/filters:format(webp)/pdt/9791194530701.jpg" },
+    { "rank": 2, "title": "베스트셀러 2위", "author": "인기작가", "price": 14000, "img": "https://contents.kyobobook.co.kr/sih/fit-in/200x0/filters:format(webp)/pdt/9791168416628.jpg" },
+    { "rank": 3, "title": "베스트셀러 3위", "author": "인기작가", "price": 16000, "img": "https://contents.kyobobook.co.kr/sih/fit-in/200x0/filters:format(webp)/pdt/9791192300000.jpg" },
+    { "rank": 4, "title": "베스트셀러 4위", "author": "인기작가", "price": 12000, "img": "https://contents.kyobobook.co.kr/sih/fit-in/200x0/filters:format(webp)/pdt/9791194530701.jpg" },
+    { "rank": 5, "title": "베스트셀러 5위", "author": "인기작가", "price": 18000, "img": "https://contents.kyobobook.co.kr/sih/fit-in/200x0/filters:format(webp)/pdt/9791168416628.jpg" },
+    { "rank": 6, "title": "베스트셀러 6위", "author": "인기작가", "price": 15000, "img": "https://contents.kyobobook.co.kr/sih/fit-in/200x0/filters:format(webp)/pdt/9791192300000.jpg" },
+    { "rank": 7, "title": "베스트셀러 7위", "author": "인기작가", "price": 13000, "img": "https://contents.kyobobook.co.kr/sih/fit-in/200x0/filters:format(webp)/pdt/9791194530701.jpg" },
+    { "rank": 8, "title": "베스트셀러 8위", "author": "인기작가", "price": 17000, "img": "https://contents.kyobobook.co.kr/sih/fit-in/200x0/filters:format(webp)/pdt/9791168416628.jpg" },
+    { "rank": 9, "title": "베스트셀러 9위", "author": "인기작가", "price": 16000, "img": "https://contents.kyobobook.co.kr/sih/fit-in/200x0/filters:format(webp)/pdt/9791192300000.jpg" },
+    { "rank": 10, "title": "베스트셀러 10위", "author": "인기작가", "price": 14000, "img": "https://contents.kyobobook.co.kr/sih/fit-in/200x0/filters:format(webp)/pdt/9791194530701.jpg" }
+  ],
+  "author": [
+    { "id": 1, "title": "이억배 작품 1", "author": "이억배", "price": 12000, "img": "https://contents.kyobobook.co.kr/sih/fit-in/200x0/filters:format(webp)/pdt/9791160945348.jpg" },
+    { "id": 2, "title": "이억배 작품 2", "author": "이억배", "price": 13000, "img": "https://contents.kyobobook.co.kr/sih/fit-in/200x0/filters:format(webp)/pdt/9791160945348.jpg" },
+    { "id": 3, "title": "이억배 작품 3", "author": "이억배", "price": 11000, "img": "https://contents.kyobobook.co.kr/sih/fit-in/200x0/filters:format(webp)/pdt/9791160945348.jpg" },
+    { "id": 4, "title": "이억배 작품 4", "author": "이억배", "price": 14000, "img": "https://contents.kyobobook.co.kr/sih/fit-in/200x0/filters:format(webp)/pdt/9791160945348.jpg" },
+    { "id": 5, "title": "이억배 작품 5", "author": "이억배", "price": 12500, "img": "https://contents.kyobobook.co.kr/sih/fit-in/200x0/filters:format(webp)/pdt/9791160945348.jpg" },
+    { "id": 6, "title": "이억배 작품 6", "author": "이억배", "price": 13500, "img": "https://contents.kyobobook.co.kr/sih/fit-in/200x0/filters:format(webp)/pdt/9791160945348.jpg" }
+  ],
+  "publisher": [],
+  "md": {
+    "KOR": [],
+    "ENG": [],
+    "EBK": [],
+    "SAM": [],
+    "HOT": []
+  },
+  "ai": [],
+  "trending": [],
+  "only": [],
+  "made": [],
+  "pod": [],
+  "casting": [],
+  "events": []
+}

@@ -1,0 +1,50 @@
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap');
+        body { font-family: 'Noto Sans KR', sans-serif; }
+        
+        .fz-24 { font-size: 24px; }
+        .fz-16 { font-size: 16px; }
+        .fz-14 { font-size: 14px; }
+        .fz-12 { font-size: 12px; }
+        .fw-700 { font-weight: 700; }
+        .max-w-300 { max-width: 1200px; }
+        
+        /* 스티키 헤더 */
+        header { transition: all 0.3s ease-in-out; }
+        .header-compact .top-banner-area { height: 0; opacity: 0; overflow: hidden; }
+        .header-compact .main-header-area { padding-top: 10px; padding-bottom: 10px; }
+        .header-compact .gnb-area { display: none; }
+        
+        /* GNB 메뉴 */
+        .gnb-menu-item { position: relative; font-weight: 500; font-size: 15px; color: #555; cursor: pointer; }
+        .gnb-menu-item.point { color: #00814a; font-weight: 700; }
+        .gnb-menu-item.point::after { content: ''; position: absolute; top: -4px; right: -8px; width: 4px; height: 4px; background: #00814a; border-radius: 50%; }
+
+        /* 오늘의 선택 슬라이더: 1(Large) + 3(Small) 구조 */
+        .today-swiper { padding: 10px 0; }
+        /* 왼쪽 큰 영역에 나온 현재(Active) 도서는 오른쪽 리스트에서 완전히 제외 */
+        .today-swiper .swiper-slide-active { 
+            display: none !important; 
+        }
+        .today-swiper .swiper-slide { transition: all 0.3s; width: 140px !important; }
+        .today-swiper .swiper-slide img { width: 140px; border-radius: 6px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); }
+
+        /* 가로 스크롤 (MD 추천 등) */
+        .md-scroll-area::-webkit-scrollbar { height: 4px; }
+        .md-scroll-area::-webkit-scrollbar-thumb { background: #ccc; border-radius: 10px; }
+
+        /* 상세 페이지 모달 */
+        #customDetailModal {
+            display: none;
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0,0,0,0.7);
+            z-index: 10000;
+            align-items: center; justify-content: center;
+        }
+        #customDetailModal.active { display: flex; }
+
+          /* 아이콘 메뉴 버튼 스타일 개선 */
+        .icon-menu-btn { display: flex; flex-direction: column; align-items: center; gap: 8px; cursor: pointer; min-width: 68px; }
+        .icon-circle { width: 52px; height: 52px; background: #f8f8f8; border-radius: 18px; display: flex; align-items: center; justify-content: center; transition: background 0.2s; font-size: 24px; }
+        .icon-menu-btn:hover .icon-circle { background: #eee; }
+        .icon-text { font-size: 12px; color: #555; font-weight: 500; text-align: center; white-space: nowrap; }
